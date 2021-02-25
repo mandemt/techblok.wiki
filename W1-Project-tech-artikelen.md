@@ -46,4 +46,19 @@ Vaak zijn bestanden met een open source license gratis.
 In een open source zet je een license, een readme, de guidelines (hoe mag je deelnemen) en een code of conduct. Dit is hoe je verwacht van de deelnemers dat ze zich gaan gedragen.
 In de readme zet je wat je project doet, waarom het nuttig is, hoe je begint en waar je terecht kunt voor hulp.
 
-
+>## [Artikel - A designers guide to terminal](https://react.design/terminal)
+ Je kunt zelf het ontwerp van de terminal kiezen hoe je bepaalde variabelen weergeeft in bijvoorbeeld kleur.
+Ik heb zelf deze voorlopige layout gekozen omdat het simpel is en een rustige kleurcontrast heeft.
+![nieuw thema](https://github.com/mandemt/techblok/blob/main/wiki/unnamed.png)
+Er zijn ook veel commands
+* pwd - waar ben ik 
+* ls - list
+* cd - change directory (cd .. - bovenliggende map)
+* mv - move file
+* touch - maak bestand
+* mkdir - maak map
+* rm - remove
+* open
+* / root dir
+* ~ user dir
+* . current dir
