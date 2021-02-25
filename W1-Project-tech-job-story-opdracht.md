@@ -47,4 +47,5 @@ Op de achtergrond worden de personen in een lijst gezet op basis van wie het laa
 De gebruikers van deze feature zijn mensen vanaf 25 jaar die zichzelf serieus nemen en dit dus willen delen met iemand anders.
 De inhoud van de gesprekken bepalen zij uiteraard zelf, maar het ontwerp is ingericht op serieuze gesprekken en zal de gebruiker ook aanzetten om vooral serieuze gesprekken te beginnen. 
 
-
+Wireframe schetsen
+![Schetsen week 1 wireframe](https://github.com/mandemt/techblok/blob/main/wiki/schets%201%20concept%20project%20tech%20w1.jpeg)
