@@ -26,7 +26,7 @@ Hierdoor kun je altijd samenwerken, ook als een computer uitgaat.
 
 > 1.2 History of git
 
-DVCS, bitkeeper en Linus Kernel gingen uit elkaar. Linux ontwikkelde iets nieuws waarvan hun doel was dat het snel zou zijn, simpel en paralelle branches werden onderhouden. Dit was in 2005
+2005: DVCS, bitkeeper en Linus Kernel gingen uit elkaar. Linux ontwikkelde iets nieuws waarvan hun doel was dat het snel zou zijn, simpel en paralelle branches werden onderhouden, zoals nu in deze repository /techblok een andere branch: readme-changes is. 
 
 > 1.3 What is git
 
