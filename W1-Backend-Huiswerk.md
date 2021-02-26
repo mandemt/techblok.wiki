@@ -1,0 +1,40 @@
+## Huiswerk
+
+>Boilerplate
+
+
+### Er is een package.json gemaakt door mij. Deze ziet er zo uit:
+
+* {
+*   "name": "package",
+*   "version": "1.0.0",
+*   "description": "informatie",
+*   "main": "index.js",
+*   "scripts": {
+*     "test": "test",
+*     "start": "echo 'hallo world'"
+*   },
+*   "repository": {
+*     "type": "git",
+*     "url": "git+https://github.com/mandemt/techblok.git"
+*   },
+*   "keywords": [
+*     "package",
+*     "json",
+*     "mandemt"
+*   ],
+*   "author": "mandemt",
+*   "license": "ISC",
+*   "bugs": {
+*     "url": "https://github.com/mandemt/techblok/issues"
+*   },
+*   "homepage": "https://github.com/mandemt/techblok#readme",
+*   "dependencies": {
+*     "camelcase": "^6.2.0",
+*     "express": "^4.17.1",
+*     "less": "^4.1.1"
+*   },
+*   "devDependencies": {
+*     "nodemon": "^2.0.7"
+*   }
+* }
