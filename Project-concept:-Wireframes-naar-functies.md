@@ -15,4 +15,15 @@
 * Informatie over contactpersoon
 * Informatie over de tijdsvolgorde
 
-### 
+### Chat overzicht
+
+>Functies
+
+* Contactpersonen bekijken
+* Zoeken naar contactpersonen
+* Contactpersoon verwijderen
+
+> Content
+
+* Contactinformatie (afbeelding, naam)
+* Nieuwe berichten
