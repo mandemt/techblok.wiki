@@ -38,5 +38,20 @@ Je moet hiervoor dan wel
 
 `app.use('/static', express.static('public'));` gebruiken.
 
-> bron: [https://www.youtube.com/watch?v=SRHQ3FM39Qg](https://www.youtube.com/watch?v=SRHQ3FM39Qg)
- 
+
+> console.log('hallo world')
+
+> const express = require('express');
+
+
+> express()
+>  .get('/', home)
+>  .listen(3000)
+
+
+> function home(req,res){
+> 	res.send`('<h1>Home pagina</h1>')`
+> }
+
+
+ bron: [https://www.youtube.com/watch?v=SRHQ3FM39Qg](https://www.youtube.com/watch?v=SRHQ3FM39Qg)
