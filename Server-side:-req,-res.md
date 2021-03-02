@@ -22,3 +22,5 @@ HTTP response geeft ook het content-type aan. Dit staat in de header van het res
 Responses hebben codes. 200 geeft aan dat het succesvol is gegaan.
 
 404 is een error.
+
+Bron: [https://www.youtube.com/watch?v=IS3HRyUXJX0](https://www.youtube.com/watch?v=IS3HRyUXJX0)
