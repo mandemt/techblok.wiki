@@ -1,4 +1,8 @@
-# Een pagina renderen met pug
+
+#### Ik heb gekozen om pug als templating engine te gebruiken omdat deze o.a werd gebruikt in de voorbeelden op de site van express zelf. Zo kwam ik meteen bij de juiste oplossing terecht en de documentatie was duidelijk.
+
+## Een pagina renderen met pug
+
 
 Dit doe je door de `res.send` regel die je normaal invult onder `app.get('/', (req,res)` te vervangen door `res.render ('pugtemplatebestand.pug', {title:'paginatitel', message: 'boodschap op site'.`
 
