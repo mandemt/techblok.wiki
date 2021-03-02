@@ -18,7 +18,7 @@
 ](https://github.com/mandemt/techblok/wiki/Requirements-list)
 
 * [Concept en doelgroep
-](https://github.com/mandemt/techblok/wiki/Job-stories-en-definitieve-job-story)
+](https://github.com/mandemt/techblok/wiki/Concept-en-doelgroep)
 
 * [Wireframe
 ](https://github.com/mandemt/techblok/wiki/Job-stories-en-definitieve-job-story)
