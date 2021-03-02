@@ -3,6 +3,9 @@
 [Server-side: Express](https://github.com/mandemt/techblok/wiki/Server-side:-Express)
 
 [Server-side: req, res](https://github.com/mandemt/techblok/wiki/Server-side:-req,-res)
+
+[Server-side: Render page](https://github.com/mandemt/techblok/wiki/Server-side:-render-een-pagina-met-dynamische-data)
+
 ##### Frontend research
 
 ##### Project research
