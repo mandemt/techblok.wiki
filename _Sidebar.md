@@ -1,6 +1,7 @@
  ## Research
 ##### Backend Research
 [Server-side: Express](https://github.com/mandemt/techblok/wiki/Server-side:-Express)
+[Server-side: req, res](https://github.com/mandemt/techblok/wiki/Server-side:-req,-res)
 ##### Frontend research
 
 ##### Project research
