@@ -1,17 +1,22 @@
-## 5 Job stories
+## Requirements list
 
-1. Wanneer ik online ben, wil ik zien wie er nog meer online zijn, zodat ik deze mensen direct kan contacteren.
 
-2. Wanneer ik dezelfde interesses heb als iemand anders, wil ik dit snel te weten komen, zodat ik deze personen kan opslaan.
+> ### Job story: Wanneer ik dezelfde interesses heb als iemand anders, wil ik dit snel te weten komen, zodat ik deze personen kan opslaan
 
-3. Wanneer ik met veel mensen in chatgesprekken ben, wil ik een overzicht dat automatisch geordend wordt, zodat ik de meest recente gesprekken snel zie.
+Gebruikerseisen:
 
-4. Wanneer ik de app start, wil ik een dashboard zien met dingen die ik gemist heb, zodat ik geen meldingen mis.
+* De gebruiker kan eenvoudig de persoon opslaan/verwijderen die hij interessant vindt.
 
-5. Wanneer ik een gesprek niet leuk vind, wil ik het contact kunnen verbreken zodat ik er geen last meer van heb.
+* De gebruiker kan zich eenvoudig navigeren door de pagina's heen.
 
-## 1 gekozen job story omzetten in requirements list
-> Job story: 
+* De gebruiker kan zijn interesses opgeven en bekijken.
 
-Wanneer ik dezelfde interesses heb als iemand anders, wil ik dit snel te weten komen, zodat ik deze personen kan opslaan.
+De gebruiker kan interesses van anderen vinden die overeenkomen met de zelf opgegeven interesses.
+
+Ontwerpeisen:
+
+* Het ontwerp pas bij de context.
+
+* Het ontwerp is voor een desktop device ontworpen.
+
 
