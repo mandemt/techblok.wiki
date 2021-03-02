@@ -45,4 +45,4 @@ De layout is:
 `const interesses = ["vissen", "gooien", "zagen"]`
 
 
-
+Bron: [https://dev.to/nkratzmeyer/displaying-dynamic-data-with-pugjs-18km](https://dev.to/nkratzmeyer/displaying-dynamic-data-with-pugjs-18km)
