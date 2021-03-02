@@ -1,1 +1,1 @@
-![Wireframe oude job story](https://github.com/mandemt/techblok/blob/main/wiki/screenshot%20tech%20w1.png)
+![Wireframe oude job story](https://github.com/mandemt/techblok/blob/main/wiki/schets%201%20concept%20project%20tech%20w1.jpeg)
