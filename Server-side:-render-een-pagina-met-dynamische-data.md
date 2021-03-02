@@ -46,3 +46,5 @@ De layout is:
 
 
 Bron: [https://dev.to/nkratzmeyer/displaying-dynamic-data-with-pugjs-18km](https://dev.to/nkratzmeyer/displaying-dynamic-data-with-pugjs-18km)
+
+Bron: [https://pugjs.org/language/tags.html](https://pugjs.org/language/tags.html)
