@@ -29,7 +29,11 @@ Nu controleert ESlint of mijn code waarschuwingen of errors bevat.
 Dit is de uitkomst daarvan in terminal:
 
 ```
+/Users/tomplaneet/techblok/index.js
+   3:17  error  'require' is not defined          no-undef
+  35:26  error  'next' is defined but never used  no-unused-vars
 
+✖ 2 problems (2 errors, 0 warnings)
 ```
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
