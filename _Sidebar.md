@@ -29,3 +29,4 @@
 
 ## Frontend
 
+https://github.com/mandemt/techblok/wiki/Front-end:-Codeplan
