@@ -15,6 +15,8 @@ Eerst doe je
 npm install eslint --save-dev
 ```
 
+Hiermee kun je dus zien welke dingen in je code je moet aanpassen (omdat het een error is)
+
 Dan doe ik 
 ```
 $ npx eslint --init
