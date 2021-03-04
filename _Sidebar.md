@@ -1,4 +1,6 @@
  ## Research
+##### Readme 
+[Markdown Wes Bos](https://github.com/mandemt/techblok/wiki/Markdown---Wes-Bos-series)
 ##### Backend Research
 [Server-side: Express](https://github.com/mandemt/techblok/wiki/Server-side:-Express)
 
