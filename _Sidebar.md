@@ -25,6 +25,8 @@
 
 [Pro git book, open source, Designers guide to Terminal](https://github.com/mandemt/techblok/wiki/W1-Project-tech-artikelen)
 
+[Hosting](https://github.com/mandemt/techblok/wiki/Hosting)
+
 
 
 ## Concept
