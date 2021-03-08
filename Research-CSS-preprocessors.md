@@ -51,5 +51,6 @@ En om het .css document te controleren op errors, doe je in Terminal het volgend
 
 `npx stylelint "pad/style.css"`
 
-Dit is de boodschap die ik kreeg:
+Bij mij had stylelint problemen met de config, wat ik niet heb kunnen verhelpen. 
+
 
