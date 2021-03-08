@@ -12,6 +12,10 @@
 [Front-end Week-1: Progressive Enhancement Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 
 ##### Project research
+
+[Code analyser: Linting ](https://github.com/mandemt/techblok/wiki/Linting)
+
+
 ## Concept
 * [Job stories + definitieve job story
 ](https://github.com/mandemt/techblok/wiki/Job-stories-en-definitieve-job-story)
