@@ -21,8 +21,9 @@
 
 [CSS preprocessors](https://github.com/mandemt/techblok/wiki/Research-CSS-preprocessors)
 
+[Git commit](https://github.com/mandemt/techblok/wiki/W2-Project-tech-git-it)
 
-
+[Pro git book, open source, Designers guide to Terminal](https://github.com/mandemt/techblok/wiki/W1-Project-tech-artikelen)
 
 
 
