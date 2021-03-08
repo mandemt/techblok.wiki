@@ -14,4 +14,23 @@ Dat gebeurt met dit command:
 
 `rollup --format=cjs --file=bundle.js -- index.js
 `
+
+
 Bij mij verandert er nog weinig aan de code, omdat ik nog geen complexe code heb in dit stadium van backend.
+
+
+## Browserify
+
+Met Browserify krijg je de mogelijkheid om require te gebruiken, ondanks een browser dit niet ondersteund. Node ondersteund dit wel, wat te ziet is bij bijvoorbeeld require('express') om Express te gebruiken voor het schrijven van een server. 
+
+Je installeert browserify met dit command:
+
+`npm install uniq`
+
+Je zet het index.js besatnd om in bundle.js waardoor bundle.js een bestand wordt dat je in een html bestand kan stoppen als `<script>` regel.
+
+Browserify doet dit door een require() regel om te zetten in een pad dat de naam een ID geeft om de functie uit te voeren die node wel kan, maar de browser niet.
+
+Het is eigenlijk een soort converter die bestanden omzet.
+Bron: [Rollup.js](rollupjs.org)
+
