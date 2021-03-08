@@ -15,6 +15,16 @@
 
 [Code analyser: Linting ](https://github.com/mandemt/techblok/wiki/Linting)
 
+[Bundlers](https://github.com/mandemt/techblok/wiki/Research-Bundlers)
+
+[Development tooling](https://github.com/mandemt/techblok/wiki/Development-tooling-research)
+
+[CSS preprocessors](https://github.com/mandemt/techblok/wiki/Research-CSS-preprocessors)
+
+
+
+
+
 
 ## Concept
 * [Job stories + definitieve job story
