@@ -21,7 +21,7 @@ Ik hoopte dat dit in package.json kon via een script, maar dat kan niet.
 Dan kies ik op welk web dyno ik mijn site wil zetten en doe ik `heroku open` om de server in de browser te openen.
 
 Dan krijg ik dit:
-![error](https://github.com/mandemt/techblok/blob/main/wiki/sc%20error%20heroku.png)
+![error](https://github.com/mandemt/techblok/blob/main/wiki/heroku%20error.png)
 
 De log ziet er zo uit nadat ik `heroku logs` doe:
 
