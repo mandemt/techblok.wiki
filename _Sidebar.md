@@ -9,7 +9,15 @@
 [Server-side: Render page](https://github.com/mandemt/techblok/wiki/Server-side:-render-een-pagina-met-dynamische-data)
 
 ##### Frontend research
-[Front-end Week-1: Progressive Enhancement Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+[Front-end Week-1 Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+
+[Front-end Week-2 Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-2-Findings)
+
+[Front-end Week-3 Findings]()
+
+[Front-end Week-4 Findings]()
+
+[Front-end Week-5 Findings]()
 
 
 ##### Project research
