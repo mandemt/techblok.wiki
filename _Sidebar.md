@@ -19,7 +19,6 @@
 
 [Front-end Week-4 Findings](https://github.com/mandemt/techblok/wiki/Frontend-week-4:-Hoisting-and-closures)
 
-[Front-end Week-5 Findings]()
 
 
 ##### Project research
