@@ -28,3 +28,14 @@ De log ziet er zo uit nadat ik `heroku logs` doe:
 ![heroku log](https://github.com/mandemt/techblok/blob/main/wiki/heroku%20log.png)
 
 wordt vervolgd
+
+
+## cloudno.de
+
+Een andere hosting geprobeerd, omdat heroku steeds dezelfde error gaf en na 3 keer opnieuw installeren weet ik niet hoe ik het kan oplossen in een korte tijd voor de deadline. 
+
+Voordat ik cloudno.de gebruikte, probeerde ik AWS, Amazon Web service, maar daar moet ik mijn adres invullen en ik wilde eerst iets anders proberen.
+
+Cloudno.de installatie ging snel, daarna moest ik een SSH public key invullen. Ik heb deze opgevraagd via Terminal, zonder succes. Ik heb zelfs aan github de SSH code toegevoegd en daarna bij cloudno.de, maar het gaat boven mijn kennis om dit succesvol te laten verlopen, omdat ik steeds de melding krijg dat cloudno.de de key niet kan berekenen. Hierdoor is het mij nog steeds niet gelukt om het project te deployen.
+
+https://docs.cloudno.de/quick-start-guide
