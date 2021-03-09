@@ -1,6 +1,7 @@
 Codeplan
 
-
+![Codeplan](https://github.com/mandemt/techblok/blob/main/wiki/IMG_5208.jpg)
+![Codeplan](https://github.com/mandemt/techblok/blob/main/wiki/IMG_5210.jpg)
 # Chapter summaries
 
 Chapter 15: Handling events
