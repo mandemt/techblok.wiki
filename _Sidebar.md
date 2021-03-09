@@ -48,4 +48,5 @@
 
 ## Frontend
 
+[Week 1 findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 https://github.com/mandemt/techblok/wiki/Front-end:-Codeplan
