@@ -11,7 +11,7 @@
 ##### Frontend research
 [Front-end Week-1 Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 
-[Front-end Week-2 Codeplan + Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-2-Findings)
+[Front-end Week-2 Codeplan + Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-2-Codeplan---Findings)
 
 [Front-end Week-3 Findings](https://github.com/mandemt/techblok/wiki/Front-end-week-3-findings)
 
