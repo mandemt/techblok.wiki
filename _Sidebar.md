@@ -14,7 +14,7 @@
 [Front-end Week-2 Codeplan + Findings](https://github.com/mandemt/techblok/wiki/Front-end-Week-2-Codeplan---Findings)
 
 [Front-end Week-3 Findings](https://github.com/mandemt/techblok/wiki/Front-end-week-3-findings)
-
+[Front end week 3 Scoping en Context](https://github.com/mandemt/techblok/wiki/Front-end:-Scope-en-Context)
 [Front-end Week-4 Findings]()
 
 [Front-end Week-5 Findings]()
