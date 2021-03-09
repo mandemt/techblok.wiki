@@ -65,7 +65,7 @@ Na het klikken op de drie puntjes opent het. Het .class van dit object is dan ve
 ![open](https://github.com/mandemt/techblok/blob/main/wiki/open.png)
 
 
-#Chapter summaries
+# Chapter summaries
 
 Chapter 4: Datastructures: Objects and Arrays
 Een boolean is een variabele met twee waarden. Deze kunnen zijn juist of onjuist.
