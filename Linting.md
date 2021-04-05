@@ -53,7 +53,14 @@ Dit is de uitkomst daarvan in terminal:
 
 Het lijkt me dan ook tijd om deze errors aan te passen. Ik zag nameliijk dat haast alles gaat om het niet definiëren van variabelen, of dat ze wel gedefineerd worden, maar niet gebruikt. Dan kunnen ze in mijn opzicht dus weg.
 
+De eerste op regel 6 klopt gewoon, omdat het een require is voor een package die eslint niet herkent.
+
+Na goed te hebben gekeken is er inderdaad iets misgegaan bij het configureren van ESlint. Daarom stel ik het opnieuw in en controleert ESLint niet meer op import/export maar op `CommonJS (require/exports).` Ik neem aan dat dit de goede configuratie is omdat vooral require veel als error werd gezien.
+
+
+
 Na de code aangepast te hebben, is dit de nieuwe uitkomst wanneer ik `npx eslint index.js` uitvoer in de terminal.
+
 
 
 
