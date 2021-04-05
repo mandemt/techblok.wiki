@@ -62,3 +62,11 @@ De main branch wordt gezien als de juiste code. Dus het is belangrijk om daar de
 Verder wordt het samenvoegen van branches mergen genoemd. Bij een merge komen ook merge conflicts voor, dat zijn veranderingen die in twee verschillende bestanden net anders zijn gedefineerd of benoemd. Dit kan je handmatig goed/ afkeuren en dan pas naar de main branch sturen.
 
 Je kunt op je eigen repository instellen dat niet zomaar iedereen iets kan mergen naar de main branch, bijvoorbeeld dat er goedkeuring nodig is. De rolverdeling op github is vrij uitgebreid om te zorgen dat niet iedereen dezelfde macht heeft.
+
+
+#### APA Bronvermelding
+
+🔥 Slater your git add and git commit into a single command: In your terminal, run : Then just git ac “commit message”. (z.d.). Wes Bos. Geraadpleegd op 1 maart 2021, van https://wesbos.com/tip/slater-your-git-add-and-git-commit/
+
+Git - git-commit Documentation. (z.d.). Git. Geraadpleegd op 5 april 2021, van https://git-scm.com/docs/git-commit
+
