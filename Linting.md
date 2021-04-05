@@ -83,6 +83,14 @@ Na dat aan te passen heb ik nog maar 5 errors over!
 De variabele 'next' dan. Dit hoort te kloppen. Maar volgens een issue op GitHub hoort `next` in een Express route alleen te gebeuren wanneer er niet gereageerd wordt. Echter gebeurd dat wel, door de req en res. 
 Gelukkig gaat het om dit geval om een 404 response en kan next gewoon weg.
 
+`const interesse` die niet gebruikt wordt. Dat wordt hij wel, maar niet in javascript. Ik kan dit tijdelijk wegwerken door bijvoorbeeld `console.log(interesse)` te doen.
+
+db wordt pas gebruikt als ik data wil updaten of aanroepen in de database, dat komt later pas.
+
+EJS is de view engine en die wordt indirect gebruikt maar niet in de code in index.js.
+
+Na dit hebben aangepast krijg ik dit als error lijst:
+
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
 video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
