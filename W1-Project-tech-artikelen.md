@@ -62,3 +62,12 @@ Er zijn ook veel commands
 * / root dir
 * ~ user dir
 * . current dir
+
+#### APA Bronvermelding
+
+Starting an Open Source Project. (z.d.). Open Source Guides. Geraadpleegd op 5 april 2021, van https://opensource.guide/starting-a-project/
+
+Git - Book. (z.d.). Git Book. Geraadpleegd op 1 maart 2021, van https://git-scm.com/book/en/v2
+
+A Designer’s Guide to the Terminal. (z.d.). React for Design. Geraadpleegd op 5 april 2021, van https://react.design/terminal
+
