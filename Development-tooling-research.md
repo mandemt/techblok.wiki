@@ -118,3 +118,12 @@ Via [Deze repository](https://github.com/lysyi3m/macos-terminal-themes) kwam ik 
 De achtergrondkleur is ook zelf te veranderen met Terminal bij instellingen. Dat heb ik gedaan en het ziet er zo uit:
 
 ![Achtergrondkleur Terminal mandemt](https://github.com/mandemt/techblok/blob/main/wiki/Schermafbeelding%202021-03-07%20om%2017.37.44.png)
+
+
+#### APA Bronvermelding
+
+Microsoft. (2016, 14 april). Visual Studio Code Themes. https://code.visualstudio.com/docs/getstarted/themes
+
+Color Highlighter - Packages - Package Control. (z.d.). Package Control. Geraadpleegd op 5 maart 2021, van https://packagecontrol.io/packages/Color%20Highlighter
+
+Studio Styles - Visual Studio color schemes. (z.d.). Studio Styles. Geraadpleegd op 5 april 2021, van https://studiostyl.es/
