@@ -33,7 +33,7 @@ Nu controleert ESlint of mijn code waarschuwingen of errors bevat.
 
 Dit is de uitkomst daarvan in terminal:
 
-```
+```console
 /Users/tomplaneet/techblok/index.js
    6:17  error  'require' is not defined                        no-undef
    9:7   error  'dotenv' is assigned a value but never used     no-unused-vars
