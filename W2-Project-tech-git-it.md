@@ -53,3 +53,12 @@ Chris Beams heeft zeven regels bedacht voor het maken van een commit message.
 * Enter na 72 tekens.
 * Vertel wat je hebt aangepast en waarom.
 
+> Branches
+
+Voor A2 zijn branches aangeraden. Dit zijn onderdelen van je repository die niet definitief zijn. Zo kan iedereen bijvoorbeeld in een eigen branch werken of per functie in een branch. Om van branch te wisselen in de terminal doe je `git checkout <branchnaam>` en alles wat je dan bewerkt en pusht gaat naar die branch toe.
+
+De main branch wordt gezien als de juiste code. Dus het is belangrijk om daar de code in te zetten die werkt zonder errors. Deze code wordt gekopieerd naar de andere branches waardoor iedereen met de juiste code werkt.
+
+Verder wordt het samenvoegen van branches mergen genoemd. Bij een merge komen ook merge conflicts voor, dat zijn veranderingen die in twee verschillende bestanden net anders zijn gedefineerd of benoemd. Dit kan je handmatig goed/ afkeuren en dan pas naar de main branch sturen.
+
+Je kunt op je eigen repository instellen dat niet zomaar iedereen iets kan mergen naar de main branch, bijvoorbeeld dat er goedkeuring nodig is. De rolverdeling op github is vrij uitgebreid om te zorgen dat niet iedereen dezelfde macht heeft.
