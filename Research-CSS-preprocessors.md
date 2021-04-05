@@ -26,8 +26,23 @@ color: $hoofdkleur;
 ```
  
 Dan zou je voor ieder ander object dat je dezelfde indeling/styling wilt geven dit moeten overtypen.
-Met Sass kun je dus het $id invullen van de styling en door het sass (` .scss`) bestand om te zetten naar css, vervangt de extensie automatisch de code `$hoofdkleur` naar `darkgray`. Dit kan voor complexere code of repetitieve code veel tijd besparen. Ook het nesten met Sass zorgt juist voor een betere leesbaarheid, omdat alleen het parent element ingevuld hoeft bovenaan, en de children elementen daaronder worden gezet. Hierdoor hoef je dus slechts 1x bijvoorbeeld `ul` in te vullen, en de children `li` en `p` ook maar 1x, in plaats van `ul`, `ul li` en `ul p ` omdat het .css document dit uiteindelijk weergeeft na het omzetten vanuit `.scss`. Verder maakt Sass ook gebruik van Mixins, wat ook te zien is bij [Pug](https://github.com/mandemt/techblok/wiki/Server-side:-Features-van-pug). 
+
+
+Met Sass kun je dus het $id invullen van de styling en door het sass (` .scss`) bestand om te zetten naar css, vervangt de extensie automatisch de code `$hoofdkleur` naar `darkgray`.
+
+Dit kan voor complexere code of repetitieve code veel tijd besparen.
+
+Ook het nesten met Sass zorgt juist voor een betere leesbaarheid, omdat alleen het parent element ingevuld hoeft bovenaan, en de children elementen daaronder worden gezet. Hierdoor hoef je dus slechts 1x bijvoorbeeld `ul` in te vullen, en de children `li` en `p` ook maar 1x, in plaats van `ul`, `ul li` en `ul p ` omdat het .css document dit uiteindelijk weergeeft na het omzetten vanuit `.scss`. Verder maakt Sass ook gebruik van Mixins, wat ook te zien is bij [Pug](https://github.com/mandemt/techblok/wiki/Server-side:-Features-van-pug). 
+
+Met dank aan deze tool kan je dus met veel minder regels dezelfde aantal dingen stylen. Maar dit is handig om te weten vanaf het begin. Als je dit later wilt doen, kan je een converter als [deze](https://beautifytools.com/css-to-scss-converter.php) gebruiken. Mijn CSS code is van 241 regels naar 164 gegaan. Dat is 32% minder code!
+
+De overeenkomsten worden ook samengevoegd en dat is hier goed te zien:
+
+![sass](sa)
+
 Bron: [Sass](sass-lang.com/install)
+
+
 
 ## PostCSS
 
