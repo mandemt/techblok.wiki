@@ -90,7 +90,14 @@ db wordt pas gebruikt als ik data wil updaten of aanroepen in de database, dat k
 EJS is de view engine en die wordt indirect gebruikt maar niet in de code in index.js.
 
 Na dit hebben aangepast krijg ik dit als error lijst:
+```js
+/Users/tomplaneet/techblok/index.js
+   9:7  error  'dotenv' is assigned a value but never used  no-unused-vars
+  13:5  error  'ejs' is assigned a value but never used     no-unused-vars
+  26:1  error  'db' is assigned a value but never used      no-unused-vars
 
+✖ 3 problems (3 errors, 0 warnings)
+```
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
 video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
