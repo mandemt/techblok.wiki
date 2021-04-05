@@ -53,6 +53,8 @@ Je zet het index.js besatnd om in bundle.js waardoor bundle.js een bestand wordt
 
 Browserify doet dit door een require() regel om te zetten in een pad dat de naam een ID geeft om de functie uit te voeren die node wel kan, maar de browser niet.
 
+Browserify is voor mijn project niet geschikt. Dit komt omdat een index.js en een script.js bijvoorbeeld heel veel verschillen. Mijn data is afkomstig uit een database en wordt op elke pagina geladen omdat de server niet runt in de browser, maar via node waardoor ik niet overal een apart script voor hoef aan te roepen.
+
 Het is eigenlijk een soort converter die bestanden omzet.
 Bron: [Rollup.js](rollupjs.org)
 
