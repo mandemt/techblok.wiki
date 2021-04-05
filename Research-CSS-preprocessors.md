@@ -38,7 +38,7 @@ Met dank aan deze tool kan je dus met veel minder regels dezelfde aantal dingen 
 
 De overeenkomsten worden ook samengevoegd en dat is hier goed te zien:
 
-![sass](sa)
+![sass](https://github.com/mandemt/techblok/blob/main/wiki/sass.png)
 
 Bron: [Sass](sass-lang.com/install)
 
