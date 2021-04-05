@@ -49,7 +49,7 @@ In de readme zet je wat je project doet, waarom het nuttig is, hoe je begint en 
 >## [Artikel - A designers guide to terminal](https://react.design/terminal)
  Je kunt zelf het ontwerp van de terminal kiezen hoe je bepaalde variabelen weergeeft in bijvoorbeeld kleur.
 Ik heb zelf deze voorlopige layout gekozen omdat het simpel is en een rustige kleurcontrast heeft.
-![nieuw thema](https://github.com/mandemt/techblok/blob/main/wiki/unnamed.png)
+![nieuw thema](https://github.com/mandemt/techblok/blob/main/wiki/Schermafbeelding%202021-03-07%20om%2017.37.44.png)
 Er zijn ook veel commands
 * pwd - waar ben ik 
 * ls - list
