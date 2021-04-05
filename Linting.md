@@ -21,7 +21,10 @@ Dan doe ik
 ```
 $ npx eslint --init
 ```
-Daarna 
+De melding die ik krijg is hieronder te zien:
+![vraag npx eslint](https://github.com/mandemt/techblok/blob/main/wiki/npx.png)
+
+De antwoorden op de vragen die eslint mij stelt, komen in een bestand genaamd `eslintrc.js` , dit heb ik zelf aangegeven en hier kan ik eventueel nog opties aanpassen. Het is namelijk een configuratiebestand, ik kies ervoor om geen dingen aan te passen. 
 Dan doe ik 
 ```
 $ npx eslint index.js
