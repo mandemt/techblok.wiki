@@ -103,3 +103,15 @@ ESLint is leidend, en hoeft dus niet altijd een directe error te betekenen, de p
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
 video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
+
+
+ESLint - “process” is not defined. (2018, 17 juni). ESLINT process not defined. https://stackoverflow.com/questions/50894000/eslint-process-is-not-definedESLint.org. (z.d.).
+
+ESLint. Geraadpleegd op 12 maart 2021, van https://eslint.orgHTMLBeautify 
+
+Packages - Package Control. (z.d.). HTMLBeautify. Geraadpleegd op 5 april 2021, van https://packagecontrol.io/packages/HTMLBeautify
+
+Wes Bos. (2019, 12 maart). ESLint + Prettier + VS Code — The Perfect Setup. https://www.youtube.com/watch?v=lHAeK8t94as
+
+What is the difference between a linter and a validator? (2015, 7 december).
+Stack Overflow. https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator
