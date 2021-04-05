@@ -51,5 +51,11 @@ Dit is de uitkomst daarvan in terminal:
 ✖ 12 problems (12 errors, 0 warnings)
 ```
 
+Het lijkt me dan ook tijd om deze errors aan te passen. Ik zag nameliijk dat haast alles gaat om het niet definiëren van variabelen, of dat ze wel gedefineerd worden, maar niet gebruikt. Dan kunnen ze in mijn opzicht dus weg.
+
+Na de code aangepast te hebben, is dit de nieuwe uitkomst wanneer ik `npx eslint index.js` uitvoer in de terminal.
+
+
+
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
 video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
