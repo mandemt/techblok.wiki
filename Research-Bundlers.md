@@ -43,6 +43,8 @@ compleet verdwenen. Volgens mij komt dat omdat het nergens gebruikt wordt en gee
 
 Met Browserify krijg je de mogelijkheid om require te gebruiken, ondanks een browser dit niet ondersteund. Node ondersteund dit wel, wat te ziet is bij bijvoorbeeld require('express') om Express te gebruiken voor het schrijven van een server. 
 
+Ik heb geprobeerd om de gebundelde versie als index.js te runnen, en de server loopt nog steeds zoals gewenst, dus er zijn geen problemen ontstaan tijdens de verbinding met de database, maar ik vrees dat wanneer er data wordt opgevraagd uit de database dat het ontbreken van `let db` wel een probleem is.
+
 Je installeert browserify met dit command:
 
 `npm install uniq`
