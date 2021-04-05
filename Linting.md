@@ -72,8 +72,13 @@ Na de code aangepast te hebben, is dit de nieuwe uitkomst wanneer ik `npx eslint
   99:26  error  'next' is defined but never used                no-unused-vars
 ```
 
-Nu is require in ieder geval weg en kan ik overige errors oplossen.
+De regel
 
+  `26:22  error  'process' is not defined                        no-undef` 
+
+Hoort voor mijn gevoel geen error te zijn. Weer een foutje in de config volgens dit artikel op [StackOverflow](https://stackoverflow.com/questions/50894000/eslint-process-is-not-defined).
+
+Na dat aan te passen heb ik nog maar 5 errors over!
 
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
