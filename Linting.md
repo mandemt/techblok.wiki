@@ -61,6 +61,18 @@ Na goed te hebben gekeken is er inderdaad iets misgegaan bij het configureren va
 
 Na de code aangepast te hebben, is dit de nieuwe uitkomst wanneer ik `npx eslint index.js` uitvoer in de terminal.
 
+```
+/Users/tomplaneet/techblok/index.js
+   9:7   error  'dotenv' is assigned a value but never used     no-unused-vars
+  13:5   error  'ejs' is assigned a value but never used        no-unused-vars
+  22:13  error  'process' is not defined                        no-undef
+  26:1   error  'db' is assigned a value but never used         no-unused-vars
+  26:22  error  'process' is not defined                        no-undef
+  80:8   error  'interesse' is assigned a value but never used  no-unused-vars
+  99:26  error  'next' is defined but never used                no-unused-vars
+```
+
+Nu is require in ieder geval weg en kan ik overige errors oplossen.
 
 
 
