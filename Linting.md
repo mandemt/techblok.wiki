@@ -35,10 +35,20 @@ Dit is de uitkomst daarvan in terminal:
 
 ```
 /Users/tomplaneet/techblok/index.js
-   3:17  error  'require' is not defined          no-undef
-  35:26  error  'next' is defined but never used  no-unused-vars
+   6:17  error  'require' is not defined                        no-undef
+   9:7   error  'dotenv' is assigned a value but never used     no-unused-vars
+   9:16  error  'require' is not defined                        no-undef
+  10:23  error  'require' is not defined                        no-undef
+  11:18  error  'require' is not defined                        no-undef
+  13:5   error  'ejs' is assigned a value but never used        no-unused-vars
+  13:11  error  'require' is not defined                        no-undef
+  22:13  error  'process' is not defined                        no-undef
+  26:1   error  'db' is assigned a value but never used         no-unused-vars
+  26:22  error  'process' is not defined                        no-undef
+  80:8   error  'interesse' is assigned a value but never used  no-unused-vars
+  99:26  error  'next' is defined but never used                no-unused-vars
 
-✖ 2 problems (2 errors, 0 warnings)
+✖ 12 problems (12 errors, 0 warnings)
 ```
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
