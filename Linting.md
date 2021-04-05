@@ -80,6 +80,9 @@ Hoort voor mijn gevoel geen error te zijn. Weer een foutje in de config volgens 
 
 Na dat aan te passen heb ik nog maar 5 errors over!
 
+De variabele 'next' dan. Dit hoort te kloppen. Maar volgens een issue op GitHub hoort `next` in een Express route alleen te gebeuren wanneer er niet gereageerd wordt. Echter gebeurd dat wel, door de req en res. 
+Gelukkig gaat het om dit geval om een 404 response en kan next gewoon weg.
+
 
 bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
 video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
