@@ -68,4 +68,13 @@ En om het .css document te controleren op errors, doe je in Terminal het volgend
 
 Bij mij had stylelint problemen met de config, wat ik niet heb kunnen verhelpen. 
 
+#### APA Bronvermelding
+
+
+stylelint/stylelint. (z.d.). GitHub. Geraadpleegd op 5 april 2021, van https://github.com/stylelint/stylelint
+
+CSS To SCSS Converter - BeautifyTools.com. (z.d.). CSS to Sass. Geraadpleegd op 5 april 2021, van https://beautifytools.com/css-to-scss-converter.php
+
+Sass: Syntactically Awesome Style Sheets. (z.d.). Sass. Geraadpleegd op 10 maart 2021, van https://sass-lang.com/
+
 
