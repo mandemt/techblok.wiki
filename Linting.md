@@ -99,10 +99,9 @@ Na dit hebben aangepast krijg ik dit als error lijst:
 ✖ 3 problems (3 errors, 0 warnings)
 ```
 
-ESLint is leidend, en hoeft dus niet altijd een directe error te betekenen, de pagina runt zoals hij hoort op dit moment waardoor deze drie errors momenteel niet behandeld hoeven te worden.
 
-bron: [StackOverflow](https://stackoverflow.com/questions/34140784/what-is-the-difference-between-a-linter-and-a-validator) 
-video: [Wes Bos](https://www.youtube.com/watch?v=lHAeK8t94as)
+
+####APA Bronnen
 
 
 ESLint - “process” is not defined. (2018, 17 juni). ESLINT process not defined. https://stackoverflow.com/questions/50894000/eslint-process-is-not-definedESLint.org. (z.d.).
