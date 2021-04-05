@@ -106,7 +106,6 @@ Een extension is [Browse Lite](https://marketplace.visualstudio.com/items?itemNa
 
 Via [Deze repository](https://github.com/lysyi3m/macos-terminal-themes) kwam ik aan een `.zip` document dat 164 thema' s voor Terminal bevat. Het thema dat ik heb gekozen is Flatland en dat ziet er zo uit:
 
-![Screenshot Thema Flatland](https://github.com/mandemt/techblok/blob/main/wiki/Schermafbeelding%202021-03-07%20om%2017.37.44.png)
 
 > Voordelen: 
 * Kleur komt overeen met animatiefilm Flatland
