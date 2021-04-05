@@ -56,5 +56,19 @@ Browserify doet dit door een require() regel om te zetten in een pad dat de naam
 Browserify is voor mijn project niet geschikt. Dit komt omdat een index.js en een script.js bijvoorbeeld heel veel verschillen. Mijn data is afkomstig uit een database en wordt op elke pagina geladen omdat de server niet runt in de browser, maar via node waardoor ik niet overal een apart script voor hoef aan te roepen.
 
 Het is eigenlijk een soort converter die bestanden omzet.
-Bron: [Rollup.js](rollupjs.org)
+
+#### APA Bronvermelding
+
+
+Rollup. (z.d.). Rollup JS. Geraadpleegd op 21 maart 2021, van https://rollupjs.org/guide/en/
+
+Browserify. (z.d.). Browserify. Geraadpleegd op 3 maart 2021, van http://browserify.org/
+
+npm: dotenv. (2019a, oktober 16). Npm: Dotenv. https://www.npmjs.com/package/dotenv
+
+Dulanga, C. (2021, 25 februari). Top 5 JavaScript Module Bundlers for 2021 - Better Programming. Medium. https://betterprogramming.pub/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
+
+
+
+
 
