@@ -2,7 +2,7 @@
 
 De bundler die ik installeer is rollup.js. 
 
-Deze module splits noderdelen uit code op, om het duidelijker te volgen en het makkelijker maakt om fouten op te lossen. 
+Deze module splits onderdelen uit code op, om het duidelijker te volgen en het makkelijker maakt om fouten op te lossen. 
 
 Ik installeer het met dit command:
 
@@ -18,7 +18,27 @@ Dat gebeurt met dit command:
 
 Bij mij verandert er nog weinig aan de code, omdat ik nog geen complexe code heb in dit stadium van backend.
 
+#### NU een paar weken later:
 
+De bundler heeft zo te zien alles dat iets required aangepast.
+
+Voor:
+
+```js
+const dotenv = require('dotenv').config();
+```
+
+Na:
+
+```js
+require('dotenv').config();
+```
+
+Ook is 
+```js
+let db = null
+``` 
+compleet verdwenen. Volgens mij komt dat omdat het nergens gebruikt wordt en geen waarde heeft dus kan het verwaarloost worden. Maar in alle mongoDB projecten wordt dit gebruikt omdat het als het goed is wel in de code moet staan en ergens anders wordt gedefineerd.
 ## Browserify
 
 Met Browserify krijg je de mogelijkheid om require te gebruiken, ondanks een browser dit niet ondersteund. Node ondersteund dit wel, wat te ziet is bij bijvoorbeeld require('express') om Express te gebruiken voor het schrijven van een server. 
