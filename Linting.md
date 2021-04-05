@@ -101,7 +101,7 @@ Na dit hebben aangepast krijg ik dit als error lijst:
 
 
 
-####APA Bronnen
+#### APA Bronnen
 
 
 ESLint - “process” is not defined. (2018, 17 juni). ESLINT process not defined. https://stackoverflow.com/questions/50894000/eslint-process-is-not-definedESLint.org. (z.d.).
