@@ -18,7 +18,7 @@ Alle reeds bewerkte bestanden naar de staging state omzetten.
 
 De staged file committen
 
-## Chris beams
+## Commit message
 
 De opmerking (commit message) moet een goede inhoud bevatten.
 
